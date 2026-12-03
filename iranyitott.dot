@@ -1,0 +1,7 @@
+digraph G {
+  "A" -> "B" [label="10"];
+  "A" -> "C" [label="40"];
+  "B" -> "C" [label="15"];
+  "B" -> "D" [label="8"];
+  "C" -> "D" [label="20"];
+}

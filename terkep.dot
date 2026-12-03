@@ -1,0 +1,12 @@
+graph Terkep {
+  node [style=filled];
+  "A" [fillcolor="#FFFFFF", label="A\nFeher"];
+  "B" [fillcolor="#555555", label="B\nFekete"];
+  "C" [fillcolor="#F08080", label="C\nPiros"];
+  "D" [fillcolor="#FFFFFF", label="D\nFeher"];
+  "A" -- "B";
+  "A" -- "C";
+  "B" -- "C";
+  "B" -- "D";
+  "C" -- "D";
+}
